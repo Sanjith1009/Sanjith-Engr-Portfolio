@@ -197,6 +197,61 @@
         </div>
       </div>
 
+      <!-- Project 7: Cucumber Cutting Game -->
+      <div class="project-card project-card--wide">
+        <div>
+          <h3>Cucumber Cutting Game</h3>
+          <p class="project-subtitle">Stanford ME 218A</p>
+          <p>Designed and built an interactive timed chopping game. Players pick a difficulty with a potentiometer, hold a capacitive-touch knife handle through an audio countdown, and chop as many cucumbers as possible in 60 seconds. An IR break-beam and limit switch validate each full chop, progress LEDs track the count, and a servo-driven dispenser rewards the player at the end of the round. Firmware runs on a PIC32 using an event-driven framework and a hierarchical state machine.</p>
+
+          <div class="tags-container">
+            <span class="tech-tag">PIC32</span>
+            <span class="tech-tag">C</span>
+            <span class="tech-tag">State Machines</span>
+            <span class="tech-tag">Capacitive Sensing</span>
+            <span class="tech-tag">KiCad</span>
+          </div>
+
+          <div class="btn-row">
+            <a href="https://willcovington.github.io/218ProjectFinalReport/" target="_blank" rel="noopener noreferrer" class="pub-btn">
+              View Full Project Report &rarr;
+            </a>
+            <a href="https://github.com/Sanjith1009/cucumber-cutting-frenzy" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--outline">
+              GitHub Repo &rarr;
+            </a>
+          </div>
+        </div>
+
+        <div class="project-media">
+          <div class="image-grid-3">
+            <img src="images/game_image.jpg" alt="Cucumber Cutting Game" class="grid-img" loading="lazy" />
+            <img src="images/electrical_218a.jpeg" alt="ME 218A Game Electronics" class="grid-img" loading="lazy" />
+            <img src="images/final-state-diagram.png" alt="Final Game State Diagram" class="grid-img" loading="lazy" />
+          </div>
+
+          <div class="video-grid-2">
+            <video controls preload="metadata" class="project-video">
+              <source src="videos/chop_game.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <video controls preload="metadata" class="project-video">
+              <source src="videos/cap_touch.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <!-- Live preview of the hosted project report -->
+          <div class="site-preview">
+            <div class="site-preview-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="site-preview-url">willcovington.github.io/218ProjectFinalReport</span>
+              <button type="button" class="site-preview-expand" data-src="https://willcovington.github.io/218ProjectFinalReport/">Expand</button>
+            </div>
+            <iframe src="https://willcovington.github.io/218ProjectFinalReport/" title="Cucumber Cutting Game Project Report" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -262,54 +317,12 @@
   </footer>
 
   <!-- Lightbox Modal for Media Expansion -->
-  <div id="media-modal" class="modal">
-    <span class="modal-close">&times;</span>
+  <div id="media-modal" class="modal" aria-hidden="true">
+    <button type="button" class="modal-close" aria-label="Close">&times;</button>
     <div class="modal-content-container" id="modal-content"></div>
   </div>
 
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const modal = document.getElementById('media-modal');
-      const modalContent = document.getElementById('modal-content');
-      const closeBtn = document.querySelector('.modal-close');
-
-      const mediaElements = document.querySelectorAll('.project-img, .grid-img, .project-video');
-
-      mediaElements.forEach(media => {
-        media.addEventListener('click', (e) => {
-          if (media.tagName === 'VIDEO' && e.offsetY > media.clientHeight - 40) {
-            return;
-          }
-          
-          if (media.tagName === 'IMG') {
-            modalContent.innerHTML = `<img src="${media.src}" alt="${media.alt}">`;
-            modal.style.display = 'flex';
-          } else if (media.tagName === 'VIDEO') {
-            const videoSrc = media.querySelector('source').src;
-            modalContent.innerHTML = `<video controls autoplay><source src="${videoSrc}" type="video/mp4"></video>`;
-            modal.style.display = 'flex';
-          }
-        });
-      });
-
-      const closeModal = () => {
-        modal.style.display = 'none';
-        modalContent.innerHTML = '';
-      };
-
-      closeBtn.addEventListener('click', closeModal);
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal || e.target === modalContent) {
-          closeModal();
-        }
-      });
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && modal.style.display === 'flex') {
-          closeModal();
-        }
-      });
-    });
-  </script>
+  <script src="script.js" defer></script>
 
 </body>
 </html>
