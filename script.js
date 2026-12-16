@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ---------- Scroll reveal ---------- */
-  const revealTargets = document.querySelectorAll('.project-card, .resource-block, .section > h2, .section > p');
+  const revealTargets = document.querySelectorAll('.timeline-item, .timeline-label, .resource-block, .section > h2, .section > p');
   if (!reduceMotion && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {

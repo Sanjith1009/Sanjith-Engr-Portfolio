@@ -37,211 +37,59 @@
   </section>
 
   <!-- Projects Section -->
-  <section id="projects" class="section">
+  <section id="projects" class="section section--wide">
     <h2>Engineering Projects</h2>
-    <div class="project-grid">
 
-      <!-- Project 1: Heat-Activated Deployable Structures -->
-      <div class="project-card">
-        <div>
-          <h3>Heat-Activated Deployable Structures</h3>
-          <p class="project-subtitle">SCI Lab at UCLA</p>
-          <p>Combined heat-shrinkable thermoplastics with 3D printed planar shapes to generate specific folded 3D structures, published to AEM.</p>
-          
-          <div class="tags-container">
-            <span class="tech-tag">Kirigami</span>
-            <span class="tech-tag">3D Printing</span>
-            <span class="tech-tag">Soft Robotics</span>
+    <!--
+      Each card is a grid: the text block sits in the top-left cell and the
+      media fills the remaining cells (right of the text, then full rows below).
+      cols-2 / cols-3 set the column count; span-2, span-rows-2 and span-all size media cells.
+    -->
+
+    <!-- Timeline: projects listed most recent to earliest -->
+    <div class="timeline">
+      <div class="timeline-label timeline-label--start">Most Recent</div>
+
+      <!-- Project: Cucumber Cutting Game -->
+      <div class="timeline-item">
+        <div class="project-card cols-3">
+          <div class="project-info">
+            <h3>Cucumber Cutting Game</h3>
+            <p class="project-subtitle">Stanford ME 218A</p>
+            <p>Designed and built an interactive timed chopping game. Players pick a difficulty with a potentiometer, hold a capacitive-touch knife handle through an audio countdown, and chop as many cucumbers as possible in 60 seconds. An IR break-beam and limit switch validate each full chop, progress LEDs track the count, and a servo-driven dispenser rewards the player at the end of the round. Firmware runs on a PIC32 using an event-driven framework and a hierarchical state machine.</p>
+
+            <div class="tags-container">
+              <span class="tech-tag">PIC32</span>
+              <span class="tech-tag">C</span>
+              <span class="tech-tag">State Machines</span>
+              <span class="tech-tag">Capacitive Sensing</span>
+              <span class="tech-tag">KiCad</span>
+            </div>
+
+            <div class="btn-row">
+              <a href="https://willcovington.github.io/218ProjectFinalReport/" target="_blank" rel="noopener noreferrer" class="pub-btn">
+                View Full Project Report &rarr;
+              </a>
+              <a href="https://github.com/Sanjith1009/cucumber-cutting-frenzy" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--outline">
+                GitHub Repo &rarr;
+              </a>
+            </div>
           </div>
 
-          <a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/adem.202502378" target="_blank" rel="noopener noreferrer" class="pub-btn">
-            View Publication (AEM) &rarr;
-          </a>
-        </div>
-
-        <div class="project-media">
-          <img src="images/bowl.png" alt="Heat-Activated Deployable Structure" class="project-img" />
-        </div>
-      </div>
-
-      <!-- Project 2: Collaborative Robotics Experiments -->
-      <div class="project-card">
-        <div>
-          <h3>Collaborative Robotics Experiments</h3>
-          <p class="project-subtitle">SCI Lab at UCLA</p>
-          <p>Worked on end-effectors (design, fabrication, rapid prototyping) for experiments with slinky manipulation and created basic python move functions for LLM to access as “toolbox”.</p>
-          
-          <div class="tags-container">
-            <span class="tech-tag">ROS2</span>
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Robotics</span>
-            <span class="tech-tag">Design for 3D Printing</span>
-          </div>
-        </div>
-
-        <div class="project-media">
-          <img src="images/end-effectors.png" alt="End-Effector Design for Slinky Manipulation" class="project-img" />
-          <video controls class="project-video">
-            <source src="videos/sawyerrobot.mp4" type="video/mp4" />
+          <img src="images/game_image.jpg" alt="Cucumber Cutting Game" class="grid-img" loading="lazy" />
+          <img src="images/electrical_218a.jpeg" alt="ME 218A Game Electronics" class="grid-img" loading="lazy" />
+          <img src="images/final-state-diagram.png" alt="Final Game State Diagram" class="grid-img" loading="lazy" />
+          <video controls preload="metadata" class="project-video">
+            <source src="videos/chop_game.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
-        </div>
-      </div>
-
-      <!-- Project 3: Multi-Modal Hidden Object Detection -->
-      <div class="project-card">
-        <div>
-          <h3>Multi-Modal Hidden Object Detection</h3>
-          <p class="project-subtitle">SCI Lab at UCLA</p>
-          <p>Sensor fusion approach to detecting occluded fruits, worked on sensor module and experiments with thermal change.</p>
-          
-          <div class="tags-container">
-            <span class="tech-tag">Sensor Hardware</span>
-            <span class="tech-tag">Thermal Cameras</span>
-            <span class="tech-tag">Rapid Prototyping</span>
-          </div>
-        </div>
-
-        <div class="project-media">
-          <div class="image-grid-3">
-            <img src="images/experiment.jpeg" alt="Multi-Modal Thermal Sensor Setup" class="grid-img" />
-            <img src="images/sensormod.jpeg" alt="Thermal Sensor Module Setup" class="grid-img" />
-            <img src="images/3dprintedsensormod.jpeg" alt="3D Printed Sensor Module" class="grid-img" />
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 4: UCLA FSAE -->
-      <div class="project-card">
-        <div>
-          <h3>UCLA FSAE - Bruin Racing</h3>
-          <p>Worked on battery pack cooling system for electric racecar. Designed ducts, calculated fan curve operating points, tested hydrophobic mesh, performed basic CFD analysis on cell segments.</p>
-          
-          <div class="tags-container">
-            <span class="tech-tag">SolidWorks</span>
-            <span class="tech-tag">Siemens Star CCM+ CFD</span>
-            <span class="tech-tag">MATLAB</span>
-          </div>
-        </div>
-
-        <div class="project-media">
-          <div class="image-grid-8">
-            <img src="images/inletduct.png" alt="FSAE Inlet Cooling Duct CAD" class="grid-img" />
-            <img src="images/outletduct.png" alt="FSAE Outlet Fan + Cooling Duct CAD" class="grid-img" />
-            <img src="images/fancurve.png" alt="Fan Curves" class="grid-img" />
-            <img src="images/segmentcfd.png" alt="Cell Segment CFD" class="grid-img" />
-            <img src="images/ductcfd.png" alt="Duct CFD" class="grid-img" />
-            <img src="images/meshtesting.png" alt="Hydrophobic Mesh Testing" class="grid-img" />
-            <img src="images/motortestbench.png" alt="Motor Test Bench" class="grid-img" />
-            <img src="images/motor bench.jpeg" alt="Motor on Motor Test Bench" class="grid-img" />
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 5: Capstone Burger Robot -->
-      <div class="project-card">
-        <div>
-          <h3>Autonomous Burger Assembly/Delivery Robot - UCLA Capstone</h3>
-          <p>Built and programmed an autonomous differential-drive robot to perform LiDAR-based course navigation, computer vision-guided customer recognition, and mechanical manipulation for burger assembly that ranked first in the capstone class.</p>
-          
-          <div class="tags-container">
-            <span class="tech-tag">ROS2</span>
-            <span class="tech-tag">LiDAR</span>
-            <span class="tech-tag">Robotics</span>
-          </div>
-        </div>
-
-        <div class="project-media">
-          <img src="images/burger-robot.jpg" alt="Autonomous Burger Assembly Robot Hardware" class="project-img" />
-          
-          <video controls class="project-video">
-            <source src="videos/LAPF_robot_demo.mp4" type="video/mp4" />
+          <video controls preload="metadata" class="project-video">
+            <source src="videos/cap_touch.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
-
-          <video controls class="project-video">
-            <source src="videos/facial_robot_demo.mp4" type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
-
-          <video controls class="project-video">
-            <source src="videos/burgerassembly.mp4" type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
-        </div>
-      </div>
-
-      <!-- Project 6: Trash-Catching Robot -->
-      <div class="project-card">
-        <div>
-          <h3>Autonomous Trash-Catching Robot</h3>
-          <p>Building a trash-catching robot where the trashcan is mounted on a linear rail and 2D camera feedback triggers Arduino stepper motor control based on computer vision motion tracking to catch crumpled trash. Currently completed motor selection, mechanical and electric circuit design, FSM-based control programming structure, bridging to Stanford cluster for Linux compute, and ROS2 environment setup with Podman containers.</p>
-          
-          <div class="tags-container">
-            <span class="tech-tag">ROS2</span>
-            <span class="tech-tag">Computer Vision</span>
-            <span class="tech-tag">Robotics</span>
-          </div>
-        </div>
-
-        <div class="project-media">
-          <div class="image-grid-2">
-            <img src="images/trash-catcher.png" alt="Trash-Catching Robot Linear Rail Design" class="grid-img" />
-            <img src="images/motoraccelcalc.png" alt="Motor Accel Calcs for DC Worm Gear Motor" class="grid-img" />
-          </div>
-          
-          <video controls class="project-video">
-            <source src="videos/slowmotor.mp4" type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
-        </div>
-      </div>
-
-      <!-- Project 7: Cucumber Cutting Game -->
-      <div class="project-card project-card--wide">
-        <div>
-          <h3>Cucumber Cutting Game</h3>
-          <p class="project-subtitle">Stanford ME 218A</p>
-          <p>Designed and built an interactive timed chopping game. Players pick a difficulty with a potentiometer, hold a capacitive-touch knife handle through an audio countdown, and chop as many cucumbers as possible in 60 seconds. An IR break-beam and limit switch validate each full chop, progress LEDs track the count, and a servo-driven dispenser rewards the player at the end of the round. Firmware runs on a PIC32 using an event-driven framework and a hierarchical state machine.</p>
-
-          <div class="tags-container">
-            <span class="tech-tag">PIC32</span>
-            <span class="tech-tag">C</span>
-            <span class="tech-tag">State Machines</span>
-            <span class="tech-tag">Capacitive Sensing</span>
-            <span class="tech-tag">KiCad</span>
-          </div>
-
-          <div class="btn-row">
-            <a href="https://willcovington.github.io/218ProjectFinalReport/" target="_blank" rel="noopener noreferrer" class="pub-btn">
-              View Full Project Report &rarr;
-            </a>
-            <a href="https://github.com/Sanjith1009/cucumber-cutting-frenzy" target="_blank" rel="noopener noreferrer" class="pub-btn pub-btn--outline">
-              GitHub Repo &rarr;
-            </a>
-          </div>
-        </div>
-
-        <div class="project-media">
-          <div class="image-grid-3">
-            <img src="images/game_image.jpg" alt="Cucumber Cutting Game" class="grid-img" loading="lazy" />
-            <img src="images/electrical_218a.jpeg" alt="ME 218A Game Electronics" class="grid-img" loading="lazy" />
-            <img src="images/final-state-diagram.png" alt="Final Game State Diagram" class="grid-img" loading="lazy" />
-          </div>
-
-          <div class="video-grid-2">
-            <video controls preload="metadata" class="project-video">
-              <source src="videos/chop_game.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
-            <video controls preload="metadata" class="project-video">
-              <source src="videos/cap_touch.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
-          </div>
 
           <!-- Live preview of the hosted project report -->
-          <div class="site-preview">
+          <div class="site-preview span-all">
             <div class="site-preview-bar">
               <span class="dot"></span><span class="dot"></span><span class="dot"></span>
               <span class="site-preview-url">willcovington.github.io/218ProjectFinalReport</span>
@@ -252,6 +100,153 @@
         </div>
       </div>
 
+      <!-- Project: Trash-Catching Robot -->
+      <div class="timeline-item">
+        <div class="project-card cols-2">
+          <div class="project-info">
+            <h3>Autonomous Trash-Catching Robot</h3>
+            <p>Building a trash-catching robot where the trashcan is mounted on a linear rail and 2D camera feedback triggers Arduino stepper motor control based on computer vision motion tracking to catch crumpled trash. Currently completed motor selection, mechanical and electric circuit design, FSM-based control programming structure, bridging to Stanford cluster for Linux compute, and ROS2 environment setup with Podman containers.</p>
+
+            <div class="tags-container">
+              <span class="tech-tag">ROS2</span>
+              <span class="tech-tag">Computer Vision</span>
+              <span class="tech-tag">Robotics</span>
+            </div>
+          </div>
+
+          <img src="images/trash-catcher.png" alt="Trash-Catching Robot Linear Rail Design" class="grid-img" loading="lazy" />
+          <img src="images/motoraccelcalc.png" alt="Motor Accel Calcs for DC Worm Gear Motor" class="grid-img" loading="lazy" />
+          <video controls preload="metadata" class="project-video">
+            <source src="videos/slowmotor.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+
+      <!-- Project: Capstone Burger Robot -->
+      <div class="timeline-item">
+        <div class="project-card cols-3">
+          <div class="project-info">
+            <h3>Autonomous Burger Assembly/Delivery Robot - UCLA Capstone</h3>
+            <p>Built and programmed an autonomous differential-drive robot to perform LiDAR-based course navigation, computer vision-guided customer recognition, and mechanical manipulation for burger assembly that ranked first in the capstone class.</p>
+
+            <div class="tags-container">
+              <span class="tech-tag">ROS2</span>
+              <span class="tech-tag">LiDAR</span>
+              <span class="tech-tag">Robotics</span>
+            </div>
+          </div>
+
+          <img src="images/burger-robot.jpg" alt="Autonomous Burger Assembly Robot Hardware" class="grid-img span-rows-2" loading="lazy" />
+          <video controls preload="metadata" class="project-video">
+            <source src="videos/LAPF_robot_demo.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <video controls preload="metadata" class="project-video">
+            <source src="videos/facial_robot_demo.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <video controls preload="metadata" class="project-video">
+            <source src="videos/burgerassembly.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+
+      <!-- Project: UCLA FSAE -->
+      <div class="timeline-item">
+        <div class="project-card cols-3 rows-short">
+          <div class="project-info">
+            <h3>UCLA FSAE - Bruin Racing</h3>
+            <p>Worked on battery pack cooling system for electric racecar. Designed ducts, calculated fan curve operating points, tested hydrophobic mesh, performed basic CFD analysis on cell segments.</p>
+
+            <div class="tags-container">
+              <span class="tech-tag">SolidWorks</span>
+              <span class="tech-tag">Siemens Star CCM+ CFD</span>
+              <span class="tech-tag">MATLAB</span>
+            </div>
+          </div>
+
+          <img src="images/inletduct.png" alt="FSAE Inlet Cooling Duct CAD" class="grid-img" loading="lazy" />
+          <img src="images/outletduct.png" alt="FSAE Outlet Fan + Cooling Duct CAD" class="grid-img" loading="lazy" />
+          <img src="images/fancurve.png" alt="Fan Curves" class="grid-img" loading="lazy" />
+          <img src="images/segmentcfd.png" alt="Cell Segment CFD" class="grid-img" loading="lazy" />
+          <img src="images/ductcfd.png" alt="Duct CFD" class="grid-img" loading="lazy" />
+          <img src="images/meshtesting.png" alt="Hydrophobic Mesh Testing" class="grid-img" loading="lazy" />
+          <img src="images/motortestbench.png" alt="Motor Test Bench" class="grid-img" loading="lazy" />
+          <img src="images/motor bench.jpeg" alt="Motor on Motor Test Bench" class="grid-img" loading="lazy" />
+        </div>
+      </div>
+
+      <!-- Project: Multi-Modal Hidden Object Detection -->
+      <div class="timeline-item">
+        <div class="project-card cols-2">
+          <div class="project-info">
+            <h3>Multi-Modal Hidden Object Detection</h3>
+            <p class="project-subtitle">SCI Lab at UCLA</p>
+            <p>Sensor fusion approach to detecting occluded fruits, worked on sensor module and experiments with thermal change.</p>
+
+            <div class="tags-container">
+              <span class="tech-tag">Sensor Hardware</span>
+              <span class="tech-tag">Thermal Cameras</span>
+              <span class="tech-tag">Rapid Prototyping</span>
+            </div>
+          </div>
+
+          <img src="images/experiment.jpeg" alt="Multi-Modal Thermal Sensor Setup" class="grid-img" loading="lazy" />
+          <img src="images/sensormod.jpeg" alt="Thermal Sensor Module Setup" class="grid-img" loading="lazy" />
+          <img src="images/3dprintedsensormod.jpeg" alt="3D Printed Sensor Module" class="grid-img" loading="lazy" />
+        </div>
+      </div>
+
+      <!-- Project: Collaborative Robotics Experiments -->
+      <div class="timeline-item">
+        <div class="project-card cols-3">
+          <div class="project-info">
+            <h3>Collaborative Robotics Experiments</h3>
+            <p class="project-subtitle">SCI Lab at UCLA</p>
+            <p>Worked on end-effectors (design, fabrication, rapid prototyping) for experiments with slinky manipulation and created basic python move functions for LLM to access as “toolbox”.</p>
+
+            <div class="tags-container">
+              <span class="tech-tag">ROS2</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Robotics</span>
+              <span class="tech-tag">Design for 3D Printing</span>
+            </div>
+          </div>
+
+          <img src="images/end-effectors.png" alt="End-Effector Design for Slinky Manipulation" class="grid-img" loading="lazy" />
+          <video controls preload="metadata" class="project-video">
+            <source src="videos/sawyerrobot.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+
+      <!-- Project: Heat-Activated Deployable Structures -->
+      <div class="timeline-item">
+        <div class="project-card cols-3">
+          <div class="project-info">
+            <h3>Heat-Activated Deployable Structures</h3>
+            <p class="project-subtitle">SCI Lab at UCLA</p>
+            <p>Combined heat-shrinkable thermoplastics with 3D printed planar shapes to generate specific folded 3D structures, published to AEM.</p>
+
+            <div class="tags-container">
+              <span class="tech-tag">Kirigami</span>
+              <span class="tech-tag">3D Printing</span>
+              <span class="tech-tag">Soft Robotics</span>
+            </div>
+
+            <a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/adem.202502378" target="_blank" rel="noopener noreferrer" class="pub-btn">
+              View Publication (AEM) &rarr;
+            </a>
+          </div>
+
+          <img src="images/bowl.png" alt="Heat-Activated Deployable Structure" class="grid-img span-2" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="timeline-label timeline-label--end">Earlier</div>
     </div>
   </section>
 
@@ -263,7 +258,7 @@
       <h3>Harbinger Motors Intern Slideshow</h3>
       <p>Slide deck detailing projects and results:</p>
       <div class="pdf-viewer">
-        <iframe src="Sanjith%20Final%20Internship%20Presentation.pdf" title="Harbinger Motors Internship Presentation"></iframe>
+        <iframe src="Sanjith%20Final%20Internship%20Presentation.pdf#page=15" title="Harbinger Motors Internship Presentation"></iframe>
       </div>
     </div>
 
@@ -271,7 +266,7 @@
       <h3>Rivian Co-op Slideshow</h3>
       <p>Slide deck detailing projects and results:</p>
       <div class="pdf-viewer">
-        <iframe src="Sanjith%20Menon%20-%20Final%20Co-op%20Presentation.pdf" title="Rivian Co-op Presentation"></iframe>
+        <iframe src="Sanjith%20Menon%20-%20Final%20Co-op%20Presentation.pdf#page=4" title="Rivian Co-op Presentation"></iframe>
       </div>
     </div>
   </section>
